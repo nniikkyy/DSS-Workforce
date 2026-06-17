@@ -111,7 +111,7 @@ class DashboardScreen extends StatelessWidget {
         slivers: [
           SliverAppBar(
             pinned: true,
-            expandedHeight: 250,
+            expandedHeight: 100,
             collapsedHeight: 76,
             backgroundColor: isDark
                 ? const Color(0xFF030D1B)
@@ -130,7 +130,7 @@ class DashboardScreen extends StatelessWidget {
             flexibleSpace: FlexibleSpaceBar(
               titlePadding: const EdgeInsets.symmetric(
                 horizontal: 24,
-                vertical: 16,
+                vertical: 8,
               ),
               centerTitle: false,
               title: LayoutBuilder(
@@ -176,7 +176,7 @@ class DashboardScreen extends StatelessWidget {
                     ),
                     SafeArea(
                       child: Padding(
-                        padding: const EdgeInsets.fromLTRB(24, 20, 24, 0),
+                        padding: const EdgeInsets.fromLTRB(24, 8, 24, 0),
                         child: SingleChildScrollView(
                           physics:
                               const NeverScrollableScrollPhysics(), // Just to provide a scroll view context for overflows
@@ -239,7 +239,7 @@ class DashboardScreen extends StatelessWidget {
                                                 fontWeight: FontWeight.w800,
                                               ),
                                         ),
-                                        const SizedBox(height: 2),
+                                        const SizedBox(height: 0),
                                         FittedBox(
                                           fit: BoxFit.scaleDown,
                                           alignment: Alignment.centerLeft,
@@ -258,43 +258,7 @@ class DashboardScreen extends StatelessWidget {
                                   ),
                                 ],
                               ),
-                              const SizedBox(height: 24),
-                              Container(
-                                padding: const EdgeInsets.symmetric(
-                                  horizontal: 14,
-                                  vertical: 10,
-                                ),
-                                decoration: BoxDecoration(
-                                  color: Colors.white.withValues(alpha: 0.08),
-                                  borderRadius: BorderRadius.circular(8),
-                                  border: Border.all(
-                                    color: Colors.white.withValues(alpha: 0.1),
-                                  ),
-                                ),
-                                child: Row(
-                                  children: [
-                                    Icon(
-                                      Icons.verified_user_outlined,
-                                      color: Colors.tealAccent[100],
-                                      size: 16,
-                                    ),
-                                    const SizedBox(width: 10),
-                                    Expanded(
-                                      child: Text(
-                                        'Securely streamline your workforce onboarding.',
-                                        style: theme.textTheme.bodySmall
-                                            ?.copyWith(
-                                              color: Colors.white.withValues(
-                                                alpha: 0.8,
-                                              ),
-                                              fontSize: 11,
-                                              fontWeight: FontWeight.w500,
-                                            ),
-                                      ),
-                                    ),
-                                  ],
-                                ),
-                              ),
+
                             ],
                           ),
                         ),
@@ -307,7 +271,7 @@ class DashboardScreen extends StatelessWidget {
           ),
           SliverToBoxAdapter(
             child: Padding(
-              padding: const EdgeInsets.fromLTRB(24, 24, 24, 0),
+              padding: const EdgeInsets.fromLTRB(24, 8, 24, 0),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [

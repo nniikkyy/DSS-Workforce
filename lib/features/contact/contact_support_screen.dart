@@ -33,7 +33,7 @@ class ContactSupportScreen extends StatelessWidget {
           _ContactCard(
             icon: Icons.phone_rounded,
             color: const Color(0xFF00BFA6),
-            title: 'Phone Support',
+            title: 'Call and WhatsApp Support',
             subtitle: 'Available during business hours',
             value: AppConfig.supportPhone,
           ),
